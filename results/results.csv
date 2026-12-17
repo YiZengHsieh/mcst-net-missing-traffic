@@ -1,0 +1,73 @@
+dataset,model,condition,MAE,RMSE,MAPE_pct
+metrla,MCSTNet,clean,3.3835,8.0862,14768220.000
+metrla,MCSTNet,random20,3.4891,8.2579,14803736.000
+metrla,MCSTNet,block20,5.4216,12.7147,14023122.000
+metrla,w/o graph,clean,3.4192,8.0907,14512206.000
+metrla,w/o graph,random20,3.5219,8.2568,14510450.000
+metrla,w/o graph,block20,5.9726,13.6030,13590505.000
+metrla,w/o mask,clean,3.4118,8.0131,15292552.000
+metrla,w/o mask,random20,3.9476,8.6035,15393567.000
+metrla,w/o mask,block20,3.8856,8.3203,15272350.000
+metrla,GRU-zero,clean,3.4217,8.1101,15328042.000
+metrla,GRU-zero,random20,3.9981,8.8036,15467448.000
+metrla,GRU-zero,block20,3.8761,8.4098,15330320.000
+metrla,TCN-lite,clean,3.4883,8.0791,15183103.000
+metrla,TCN-lite,random20,3.9911,8.6359,15274886.000
+metrla,TCN-lite,block20,4.1445,8.4457,15064852.000
+metrla,Persistence,clean,3.8200,8.4475,15285255.000
+metrla,Persistence,random20,4.5735,9.1750,15280070.000
+metrla,Persistence,block20,4.0319,8.6644,15331509.000
+metrla,HistoricalAvg,clean,3.7111,8.5327,15289947.000
+metrla,HistoricalAvg,random20,4.0603,8.5489,15334177.000
+metrla,HistoricalAvg,block20,4.2616,8.8207,15327078.000
+metrla,Ridge,clean,7.0302,11.1432,13379122.000
+metrla,Ridge,random20,9.6656,13.3308,12753027.000
+metrla,Ridge,block20,9.5875,13.6436,12858240.000
+pemsbay,MCSTNet,clean,2.6339,5.7390,6.821
+pemsbay,MCSTNet,random20,2.7123,5.8987,7.008
+pemsbay,MCSTNet,block20,2.7133,5.8834,6.977
+pemsbay,w/o graph,clean,2.6609,5.9252,6.702
+pemsbay,w/o graph,random20,2.7459,6.0724,6.956
+pemsbay,w/o graph,block20,2.7761,6.1397,7.036
+pemsbay,w/o mask,clean,2.5521,5.5675,6.562
+pemsbay,w/o mask,random20,3.6699,8.4260,10.425
+pemsbay,w/o mask,block20,2.8818,6.2410,7.316
+pemsbay,GRU-zero,clean,2.6495,5.8646,6.641
+pemsbay,GRU-zero,random20,3.7749,8.5483,10.641
+pemsbay,GRU-zero,block20,3.0307,6.5568,7.641
+pemsbay,TCN-lite,clean,2.6426,5.7580,6.653
+pemsbay,TCN-lite,random20,3.6802,8.1307,10.220
+pemsbay,TCN-lite,block20,3.0196,6.4731,7.550
+pemsbay,Persistence,clean,2.7626,6.3025,6.318
+pemsbay,Persistence,random20,3.5908,7.8985,9.344
+pemsbay,Persistence,block20,3.0124,6.7905,7.141
+pemsbay,HistoricalAvg,clean,3.9041,8.2804,9.346
+pemsbay,HistoricalAvg,random20,4.1053,8.0283,10.751
+pemsbay,HistoricalAvg,block20,4.2950,8.5378,11.226
+pemsbay,Ridge,clean,3.3969,6.2120,7.871
+pemsbay,Ridge,random20,4.3418,7.8647,11.030
+pemsbay,Ridge,block20,4.0916,7.2123,9.661
+pems08,MCSTNet,clean,19.9989,30.6945,3013929.500
+pems08,MCSTNet,random20,20.7442,31.7255,3202837.000
+pems08,MCSTNet,block20,22.2603,34.4798,4884121.500
+pems08,w/o graph,clean,20.8094,31.8107,3034652.750
+pems08,w/o graph,random20,21.3796,32.6254,2962939.250
+pems08,w/o graph,block20,22.2529,34.2195,6088204.500
+pems08,w/o mask,clean,18.1188,27.6967,3511947.250
+pems08,w/o mask,random20,36.9874,51.7750,55531024.000
+pems08,w/o mask,block20,35.0782,57.6482,42056872.000
+pems08,GRU-zero,clean,20.0129,30.5660,2679076.250
+pems08,GRU-zero,random20,41.6530,59.4808,74670304.000
+pems08,GRU-zero,block20,37.5147,63.4046,49097268.000
+pems08,TCN-lite,clean,20.1213,30.4226,4283666.500
+pems08,TCN-lite,random20,40.5630,57.8059,59119124.000
+pems08,TCN-lite,block20,38.4018,65.4652,53381456.000
+pems08,Persistence,clean,22.2300,34.1636,2820395.500
+pems08,Persistence,random20,41.3398,70.7504,35647540.000
+pems08,Persistence,block20,28.4582,49.1044,19091956.000
+pems08,HistoricalAvg,clean,27.6138,42.5496,3423249.500
+pems08,HistoricalAvg,random20,37.5268,50.6793,38212136.000
+pems08,HistoricalAvg,block20,42.4079,61.3171,36165772.000
+pems08,Ridge,clean,26.7598,39.6629,2885243.750
+pems08,Ridge,random20,45.4770,65.8876,14908825.000
+pems08,Ridge,block20,48.3108,70.9334,13731508.000
